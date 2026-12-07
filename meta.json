@@ -1,0 +1,25 @@
+{
+  "repo": "comfyui-desktop-full-windows-setup",
+  "product": "ComfyUI",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "comfyui",
+    "comfyui-windows",
+    "workflow-ai",
+    "image-generation",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "ComfyUI Windows Setup",
+  "preview_image": "banner.png"
+}
